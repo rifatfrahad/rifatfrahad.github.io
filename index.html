@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rifat Faisal Rahad | MIS & Data Specialist · AI Automation Specialist</title>
+<meta name="description" content="Rifat Faisal Rahad — MIS & Data Specialist and AI Automation Specialist (n8n). Nearly 8 years across corporate, manufacturing and development sectors. Dhaka, Bangladesh.">
+<style>
+  :root{
+    --bg:#0b1220; --panel:#111a2e; --panel2:#16223c; --line:#243354;
+    --text:#e8edf7; --muted:#9fb0cc; --accent:#f5a623; --accent2:#4da3ff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  header{padding:64px 0 40px;background:radial-gradient(900px 400px at 20% -10%,#1d2f57 0%,transparent 60%),radial-gradient(700px 350px at 90% 0%,#3a2a08 0%,transparent 55%)}
+  .badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:5px 14px;font-size:13px;font-weight:600;letter-spacing:.4px;margin-bottom:18px}
+  h1{font-size:44px;line-height:1.15;font-weight:800}
+  h1 .gold{color:var(--accent)}
+  .subtitle{font-size:20px;color:var(--text);margin-top:10px;font-weight:600}
+  .intro{color:var(--muted);max-width:760px;margin-top:14px;font-size:16.5px}
+  .intro strong{color:var(--text)}
+  .meta{margin-top:18px;color:var(--muted);font-size:15px}
+  .meta b{color:var(--text)}
+  .cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 22px;border-radius:8px;font-weight:700;font-size:15px}
+  .btn-gold{background:var(--accent);color:#141414}
+  .btn-gold:hover{text-decoration:none;opacity:.92}
+  .btn-ghost{border:1px solid var(--line);color:var(--text)}
+  .btn-ghost:hover{text-decoration:none;border-color:var(--accent2)}
+  /* SECTIONS */
+  section{padding:44px 0 8px}
+  .kicker{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+  h2{font-size:29px;margin:6px 0 18px;font-weight:800}
+  /* SNAPSHOT */
+  .snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:22px}
+  .snap .cell{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .snap .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+  .snap .v{font-weight:700;margin-top:3px;font-size:15.5px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .stat{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:12px;padding:22px;text-align:center}
+  .stat .num{font-size:34px;font-weight:800;color:var(--accent)}
+  .stat .lbl{color:var(--muted);font-size:14px;margin-top:4px}
+  /* PROJECTS */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .tags{margin-top:12px;display:flex;gap:7px;flex-wrap:wrap}
+  .tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+  /* CAREER */
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:18px 20px}
+  summary{cursor:pointer;font-size:17px;font-weight:700;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary .role{color:var(--accent)}
+  summary .when{float:right;color:var(--muted);font-weight:600;font-size:14px}
+  details ul{margin:12px 0 2px 18px;color:var(--muted);font-size:15px}
+  details li{margin-bottom:6px}
+  details li b{color:var(--text)}
+  /* STACK */
+  .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .stack .card h3{color:var(--accent2);font-size:16px;text-transform:uppercase;letter-spacing:1px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .chip{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:5px 12px;font-size:13.5px}
+  /* EDU */
+  .edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .edu h3{font-size:16px;color:var(--accent2);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+  .edu .item{margin-bottom:12px}
+  .edu .yr{color:var(--accent);font-weight:700;font-size:13.5px}
+  .edu .deg{font-weight:700}
+  .edu .org{color:var(--muted);font-size:14.5px}
+  /* CONTACT */
+  .contact{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:30px;margin:20px 0 10px}
+  .contact .row{display:flex;gap:26px;flex-wrap:wrap;margin-top:14px}
+  .contact .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+  .contact .v{font-weight:700;font-size:16.5px}
+  footer{padding:30px 0 44px;color:var(--muted);font-size:13.5px;text-align:center}
+  @media(max-width:640px){h1{font-size:33px} summary .when{float:none;display:block}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="badge">Available for Freelance Automation Projects, Consulting &amp; MIS Roles</span>
+    <h1>Rifat Faisal Rahad <span class="gold">| MIS &amp; Data Specialist · AI Automation Specialist</span></h1>
+    <p class="subtitle">Nearly 8 Years of MIS &amp; Data Analytics — Now Building AI Workflow Automations with n8n</p>
+    <p class="intro">Results-oriented MIS and Data Analyst with a proven track record in data governance, KPI tracking and operational reporting across <strong>corporate, manufacturing and development sectors</strong>. I build automated dashboards (<strong>Power BI, Excel</strong>) and, more recently, intelligent workflow automations with <strong>n8n, Google Gemini and AI agents</strong> that remove business busywork — scheduling, lead generation and content — with a human in the loop where it matters.</p>
+    <p class="meta">📍 Dhaka, Bangladesh &nbsp;·&nbsp; ✉️ <b>rfrahad@gmail.com</b> &nbsp;·&nbsp; 📱 <b>+880 1750-243543</b></p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#projects">See My Automation Projects</a>
+      <a class="btn btn-ghost" href="#contact">Contact Me</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Executive Snapshot</p>
+    <h2>At a Glance</h2>
+    <div class="snap">
+      <div class="cell"><div class="k">Education</div><div class="v">M.Sc. CSE, Stamford University · B.Sc. Mathematics, Jahangirnagar University</div></div>
+      <div class="cell"><div class="k">Core Domain</div><div class="v">MIS, Data Analytics &amp; Reporting</div></div>
+      <div class="cell"><div class="k">AI &amp; Automation</div><div class="v">n8n, Google Gemini, AI Agents</div></div>
+      <div class="cell"><div class="k">Data &amp; BI</div><div class="v">Power BI, Advanced Excel, Tableau, KoboToolbox</div></div>
+      <div class="cell"><div class="k">Sectors</div><div class="v">Development (BRAC, UNDP), Corporate &amp; Manufacturing</div></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">~8 Years</div><div class="lbl">MIS &amp; Data Analytics Experience</div></div>
+      <div class="stat"><div class="num">50+</div><div class="lbl">Field Staff Trained on Digital MIS Platforms</div></div>
+      <div class="stat"><div class="num">~40%</div><div class="lbl">Reduction in Manual Data Entry Errors (Reporting Automation)</div></div>
+      <div class="stat"><div class="num">4</div><div class="lbl">Working AI Automations Built &amp; Demoed in n8n</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <p class="kicker">Proof of Work</p>
+    <h2>Featured AI Automation Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AI Meeting Scheduler — Telegram to Google Calendar</h3>
+        <p>Send one Telegram text message — Gemini AI extracts the meeting, checks Google Calendar for conflicts, books it and confirms back in Telegram. If the time is taken, it warns you instead of double-booking.</p>
+        <div class="tags"><span class="tag">n8n</span><span class="tag">Telegram API</span><span class="tag">Gemini AI</span><span class="tag">Google Calendar</span></div>
+      </div>
+      <div class="card">
+        <h3>Lead Generation Automation — Apify to Google Sheets</h3>
+        <p>Apify scrapes business leads, n8n cleans and structures the data, and qualified leads land in Google Sheets — ready for outreach, with zero manual copying.</p>
+        <div class="tags"><span class="tag">n8n</span><span class="tag">Apify</span><span class="tag">Data Extraction</span><span class="tag">Google Sheets</span></div>
+      </div>
+      <div class="card">
+        <h3>AI Facebook Post Creator — Telegram Approval Workflow</h3>
+        <p>Send a topic on Telegram — Gemini AI writes a Facebook post and sends it back for your approval. Approve to publish; ask for changes and it rewrites. Nothing goes live without your OK.</p>
+        <div class="tags"><span class="tag">n8n</span><span class="tag">Gemini AI</span><span class="tag">Facebook API</span><span class="tag">Human-in-the-Loop</span></div>
+      </div>
+      <div class="card">
+        <h3>Workshop Registration Automation — Form, Sheets &amp; Email</h3>
+        <p>A complete registration system: a web form saves participants to Google Sheets, checks duplicates automatically, and auto-emails the course schedule — date, building and room.</p>
+        <div class="tags"><span class="tag">n8n</span><span class="tag">Google Sheets</span><span class="tag">Gmail</span><span class="tag">Duplicate Check</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Career Progression</p>
+    <h2>Nearly 8 Years Across MIS, Data &amp; Business Development</h2>
+
+    <details open>
+      <summary><span class="role">Business Development Specialist</span> — Inorizon AI, Dhaka <span class="when">Aug 2026 – Present</span></summary>
+      <ul>
+        <li><b>Business development:</b> identify and evaluate new opportunities across corporate and development-sector clients — tender tracking, partnership scouting and market research.</li>
+        <li><b>Proposal writing &amp; bid management:</b> lead technical and financial proposals for donor-funded projects (UNDP, Start Network and similar agencies), coordinating consortium partners and submission compliance.</li>
+        <li><b>KoboToolbox design:</b> design and configure data-collection forms for MEAL frameworks and development programmes.</li>
+        <li><b>Software design &amp; testing:</b> collaborate with technical teams on AI-driven web and SaaS products before deployment.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="role">Deputy Manager, MIS</span> — BRAC, Dhaka <span class="when">Mar 2023 – Feb 2026</span></summary>
+      <ul>
+        <li><b>MIS leadership:</b> consolidated field-level data from multiple programmes into a central MIS for strategic planning and donor decisions.</li>
+        <li><b>KPI &amp; performance tracking:</b> defined performance indicators and reporting frameworks with programme leads, highlighting progress and performance gaps.</li>
+        <li><b>Dashboards:</b> developed and managed interactive Power BI dashboards with structured summaries and variance analyses for regional teams.</li>
+        <li><b>Data governance:</b> field monitoring visits and routine data audits; liaised with software vendors on system functionality and security.</li>
+        <li><b>Key achievements:</b> designed an integrated youth mapping platform supporting targeted resource allocation; district-level analytics reports instrumental in programme adjustments and new funding; trained 50+ field staff and coached 24 personnel on advanced analytics.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="role">Information Systems Analyst</span> — Star Pipes &amp; Plastics Ltd., Dhaka <span class="when">Jul 2019 – Feb 2023</span></summary>
+      <ul>
+        <li><b>Sales &amp; operational MIS:</b> analysed business processes and led implementation of MIS and ERP modules for production, sales and logistics.</li>
+        <li><b>Data validation:</b> managed system audits and established validation and reconciliation protocols for management reporting.</li>
+        <li><b>Key achievement:</b> automated core performance reports and dashboards — cutting manual data entry errors by ~40% and shortening the monthly reporting cycle significantly.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="role">MIS Officer</span> — Bombay Sweets &amp; Co. Ltd., Dhaka <span class="when">Aug 2018 – Apr 2019</span></summary>
+      <ul>
+        <li><b>Enterprise MIS:</b> managed the core MIS across finance, sales and inventory, ensuring data consistency and completeness.</li>
+        <li><b>Compliance &amp; training:</b> regular compliance checks on data processes; onboarded and trained staff on new data systems and standardised reporting procedures.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Capabilities &amp; Ecosystem</p>
+    <h2>Technical Stack &amp; Skills</h2>
+    <div class="stack">
+      <div class="card">
+        <h3>AI &amp; Automation</h3>
+        <div class="chips">
+          <span class="chip">n8n (Self-Hosted &amp; Cloud)</span><span class="chip">Google Gemini API</span><span class="chip">AI Agents</span><span class="chip">Apify Web Scraping</span><span class="chip">Telegram API</span><span class="chip">Google Sheets &amp; Calendar APIs</span><span class="chip">REST API &amp; Webhooks</span><span class="chip">Make.com</span><span class="chip">Zapier</span><span class="chip">ngrok</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Data &amp; Business Intelligence</h3>
+        <div class="chips">
+          <span class="chip">Power BI Dashboards</span><span class="chip">Advanced MS Excel</span><span class="chip">Tableau</span><span class="chip">SQL (Basic)</span><span class="chip">Python — pandas, NumPy, Seaborn, scikit-learn</span><span class="chip">KPI Definition &amp; Monitoring</span><span class="chip">Data Validation &amp; Reconciliation</span><span class="chip">Variance Analysis</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Domain &amp; Delivery</h3>
+        <div class="chips">
+          <span class="chip">MIS Cycle Ownership</span><span class="chip">KoboToolbox Form Design</span><span class="chip">MEAL Frameworks</span><span class="chip">Technical &amp; Financial Proposals</span><span class="chip">BRD / SRS Documentation</span><span class="chip">ERP Modules (Production, Sales, Inventory)</span><span class="chip">SOP Development</span><span class="chip">End-User Training</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Academic &amp; Professional Credentials</p>
+    <h2>Education, Certifications &amp; Languages</h2>
+    <div class="edu">
+      <div class="card">
+        <h3>Academic Degrees</h3>
+        <div class="item"><div class="yr">2017 – 2018</div><div class="deg">M.Sc. in Computer Science &amp; Engineering</div><div class="org">Stamford University Bangladesh</div></div>
+        <div class="item"><div class="yr">2007 – 2012</div><div class="deg">B.Sc. in Mathematics</div><div class="org">Jahangirnagar University</div></div>
+        <div class="item"><div class="yr">2015 – 2016</div><div class="deg">Diploma in ICT</div><div class="org">Bangladesh Computer Council</div></div>
+      </div>
+      <div class="card">
+        <h3>Certifications &amp; Training</h3>
+        <div class="item"><div class="yr">Nov 2024</div><div class="deg">Project Monitoring, Evaluation, Accountability &amp; Learning (MEAL)</div><div class="org">Bangladesh Institute of Management</div></div>
+        <div class="item"><div class="yr">2026</div><div class="deg">The Data Science Course: Complete Data Science Bootcamp</div><div class="org">Udemy — Statistics, Python Data Analysis, Regression, Clustering, Neural Networks (TensorFlow 2)</div></div>
+        <div class="item"><div class="yr">2026</div><div class="deg">AI Automation Engineering (n8n)</div><div class="org">Creative IT Institute &amp; Self-Directed</div></div>
+      </div>
+      <div class="card">
+        <h3>Languages</h3>
+        <div class="item"><div class="deg">Bengali</div><div class="org">Native Proficiency</div></div>
+        <div class="item"><div class="deg">English</div><div class="org">Professional Working Proficiency</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker">Let's Collaborate</p>
+    <h2>Ready to Discuss an Automation Project, MIS Role or Consultancy?</h2>
+    <div class="contact">
+      <p style="color:var(--muted)">Whether you need an AI automation built in n8n, dashboards and reporting systems that run themselves, or an experienced MIS specialist for your programme — feel free to reach out directly.</p>
+      <div class="row">
+        <div><div class="k">Primary Email</div><div class="v">rfrahad@gmail.com</div></div>
+        <div><div class="k">Mobile / WhatsApp</div><div class="v">+880 1750-243543</div></div>
+        <div><div class="k">Location</div><div class="v">Dhaka, Bangladesh</div></div>
+        <div><div class="k">GitHub</div><div class="v"><a href="https://github.com/rifatfrahad">github.com/rifatfrahad</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Rifat Faisal Rahad. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
