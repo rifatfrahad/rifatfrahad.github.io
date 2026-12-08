@@ -9,19 +9,33 @@
   :root{
     --bg:#0b1220; --panel:#111a2e; --panel2:#16223c; --line:#243354;
     --text:#e8edf7; --muted:#9fb0cc; --accent:#f5a623; --accent2:#4da3ff;
+    --navh:60px;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding-top:var(--navh)}
   a{color:var(--accent2);text-decoration:none}
   a:hover{text-decoration:underline}
   .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  /* FIXED NAV */
+  nav{position:fixed;top:0;left:0;right:0;height:var(--navh);z-index:1000;background:rgba(11,18,32,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:26px;height:var(--navh)}
+  .logo{font-weight:800;font-size:17px;color:var(--text);white-space:nowrap}
+  .logo span{color:var(--accent)}
+  .logo:hover{text-decoration:none}
+  .navlinks{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+  .navlinks::-webkit-scrollbar{display:none}
+  .navlinks a{color:var(--muted);font-size:14.5px;font-weight:600;padding:7px 12px;border-radius:7px;white-space:nowrap}
+  .navlinks a:hover{color:var(--text);background:var(--panel2);text-decoration:none}
+  .navlinks a.cta-link{color:#141414;background:var(--accent)}
+  .navlinks a.cta-link:hover{background:var(--accent);opacity:.92;color:#141414}
   /* HERO */
   header{padding:64px 0 40px;background:radial-gradient(900px 400px at 20% -10%,#1d2f57 0%,transparent 60%),radial-gradient(700px 350px at 90% 0%,#3a2a08 0%,transparent 55%)}
   .badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:5px 14px;font-size:13px;font-weight:600;letter-spacing:.4px;margin-bottom:18px}
   h1{font-size:44px;line-height:1.15;font-weight:800}
   h1 .gold{color:var(--accent)}
   .subtitle{font-size:20px;color:var(--text);margin-top:10px;font-weight:600}
-  .intro{color:var(--muted);max-width:760px;margin-top:14px;font-size:16.5px}
+  .intro{color:var(--muted);max-width:820px;margin-top:14px;font-size:16.5px}
   .intro strong{color:var(--text)}
   .meta{margin-top:18px;color:var(--muted);font-size:15px}
   .meta b{color:var(--text)}
@@ -32,9 +46,12 @@
   .btn-ghost{border:1px solid var(--line);color:var(--text)}
   .btn-ghost:hover{text-decoration:none;border-color:var(--accent2)}
   /* SECTIONS */
-  section{padding:44px 0 8px}
+  section{padding:44px 0 8px;scroll-margin-top:calc(var(--navh) + 14px)}
+  header{scroll-margin-top:var(--navh)}
   .kicker{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
-  h2{font-size:29px;margin:6px 0 18px;font-weight:800}
+  h2{font-size:29px;margin:6px 0 14px;font-weight:800}
+  .lead{color:var(--muted);font-size:16px;max-width:880px;margin-bottom:22px}
+  .lead strong{color:var(--text)}
   /* SNAPSHOT */
   .snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:22px}
   .snap .cell{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
@@ -49,6 +66,8 @@
   .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
   .card h3{font-size:18px;margin-bottom:8px}
   .card p{color:var(--muted);font-size:15px}
+  .card p + p{margin-top:8px}
+  .card p strong{color:var(--text)}
   .tags{margin-top:12px;display:flex;gap:7px;flex-wrap:wrap}
   .tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
   /* CAREER */
@@ -57,38 +76,59 @@
   summary::-webkit-details-marker{display:none}
   summary .role{color:var(--accent)}
   summary .when{float:right;color:var(--muted);font-weight:600;font-size:14px}
+  details .story{color:var(--muted);font-size:15px;margin-top:12px}
+  details .story strong{color:var(--text)}
   details ul{margin:12px 0 2px 18px;color:var(--muted);font-size:15px}
   details li{margin-bottom:6px}
   details li b{color:var(--text)}
   /* STACK */
   .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
   .stack .card h3{color:var(--accent2);font-size:16px;text-transform:uppercase;letter-spacing:1px}
-  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .stack .card p{margin-top:8px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
   .chip{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:5px 12px;font-size:13.5px}
   /* EDU */
   .edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
   .edu h3{font-size:16px;color:var(--accent2);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
-  .edu .item{margin-bottom:12px}
+  .edu .item{margin-bottom:14px}
   .edu .yr{color:var(--accent);font-weight:700;font-size:13.5px}
   .edu .deg{font-weight:700}
   .edu .org{color:var(--muted);font-size:14.5px}
+  .edu .note{color:var(--muted);font-size:14px;margin-top:3px}
   /* CONTACT */
   .contact{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:30px;margin:20px 0 10px}
-  .contact .row{display:flex;gap:26px;flex-wrap:wrap;margin-top:14px}
+  .contact p{color:var(--muted);font-size:15.5px}
+  .contact p + p{margin-top:10px}
+  .contact p strong{color:var(--text)}
+  .contact .row{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px}
   .contact .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
   .contact .v{font-weight:700;font-size:16.5px}
   footer{padding:30px 0 44px;color:var(--muted);font-size:13.5px;text-align:center}
-  @media(max-width:640px){h1{font-size:33px} summary .when{float:none;display:block}}
+  @media(max-width:640px){h1{font-size:33px} summary .when{float:none;display:block} .logo{font-size:15px} nav .wrap{gap:14px}}
 </style>
 </head>
 <body>
 
-<header>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Rifat Faisal Rahad <span>| RFR</span></a>
+    <div class="navlinks">
+      <a href="#snapshot">Snapshot</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="cta-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header id="top">
   <div class="wrap">
     <span class="badge">Available for Freelance Automation Projects, Consulting &amp; MIS Roles</span>
     <h1>Rifat Faisal Rahad <span class="gold">| MIS &amp; Data Specialist · AI Automation Specialist</span></h1>
     <p class="subtitle">Nearly 8 Years of MIS &amp; Data Analytics — Now Building AI Workflow Automations with n8n</p>
-    <p class="intro">Results-oriented MIS and Data Analyst with a proven track record in data governance, KPI tracking and operational reporting across <strong>corporate, manufacturing and development sectors</strong>. I build automated dashboards (<strong>Power BI, Excel</strong>) and, more recently, intelligent workflow automations with <strong>n8n, Google Gemini and AI agents</strong> that remove business busywork — scheduling, lead generation and content — with a human in the loop where it matters.</p>
+    <p class="intro">Results-oriented MIS and Data Analyst with a proven track record in data governance, KPI tracking and operational reporting across <strong>corporate, manufacturing and development sectors</strong>. For most of my career I have helped organisations answer one question with confidence — <strong>what is actually happening, and what should we do next?</strong> — by turning scattered field, sales and operational data into dashboards and reports that managers genuinely use. I build automated dashboards (<strong>Power BI, Excel</strong>) and, more recently, intelligent workflow automations with <strong>n8n, Google Gemini and AI agents</strong> that remove business busywork — scheduling, lead generation and content — with a human in the loop where it matters. The common thread in everything I build: <strong>less manual effort, fewer errors, and information that arrives before the decision, not after it.</strong></p>
     <p class="meta">📍 Dhaka, Bangladesh &nbsp;·&nbsp; ✉️ <b>rfrahad@gmail.com</b> &nbsp;·&nbsp; 📱 <b>+880 1750-243543</b></p>
     <div class="cta">
       <a class="btn btn-gold" href="#projects">See My Automation Projects</a>
@@ -97,10 +137,11 @@
   </div>
 </header>
 
-<section>
+<section id="snapshot">
   <div class="wrap">
     <p class="kicker">Executive Snapshot</p>
     <h2>At a Glance</h2>
+    <p class="lead">My career has one through-line: <strong>start where the data is messy, finish where the decision is easy.</strong> I began in enterprise MIS for a large food manufacturer, moved into systems analysis for a manufacturing group, then led MIS at BRAC — one of the world's largest development organisations — where field data from multiple programmes had to become one trustworthy picture for leadership and donors. Today I apply that same discipline in two directions: <strong>business development and proposal work at Inorizon</strong>, and <strong>AI automation building</strong> — designing n8n workflows that give small teams the leverage of a much larger back office.</p>
     <div class="snap">
       <div class="cell"><div class="k">Education</div><div class="v">M.Sc. CSE, Stamford University · B.Sc. Mathematics, Jahangirnagar University</div></div>
       <div class="cell"><div class="k">Core Domain</div><div class="v">MIS, Data Analytics &amp; Reporting</div></div>
@@ -121,38 +162,45 @@
   <div class="wrap">
     <p class="kicker">Proof of Work</p>
     <h2>Featured AI Automation Projects</h2>
+    <p class="lead">These are not mock-ups — each system below is a <strong>working n8n workflow, built and demoed end to end</strong>. I build automations the way I built MIS systems: around a real person's real routine, with the boring failure cases handled (duplicates, conflicts, approvals) instead of ignored. Every workflow follows the same design philosophy — <strong>the machine does the repetitive work, the human keeps the decisions.</strong></p>
     <div class="grid">
       <div class="card">
         <h3>AI Meeting Scheduler — Telegram to Google Calendar</h3>
         <p>Send one Telegram text message — Gemini AI extracts the meeting, checks Google Calendar for conflicts, books it and confirms back in Telegram. If the time is taken, it warns you instead of double-booking.</p>
+        <p><strong>Why it matters:</strong> scheduling a meeting normally means opening a calendar, checking availability, typing the details and confirming with the other person. Here the whole job is one sentence in a chat app you already use — the AI handles extraction, the conflict check protects you from the classic double-booking mistake, and the confirmation closes the loop without a single extra app.</p>
         <div class="tags"><span class="tag">n8n</span><span class="tag">Telegram API</span><span class="tag">Gemini AI</span><span class="tag">Google Calendar</span></div>
       </div>
       <div class="card">
         <h3>Lead Generation Automation — Apify to Google Sheets</h3>
         <p>Apify scrapes business leads, n8n cleans and structures the data, and qualified leads land in Google Sheets — ready for outreach, with zero manual copying.</p>
+        <p><strong>Why it matters:</strong> manual prospecting burns hours on searching, copying and reformatting before a single message is sent. This pipeline turns a search brief into a clean, deduplicated, outreach-ready list automatically — the repetitive research is done by the workflow, so the human starts where humans add value: the conversation.</p>
         <div class="tags"><span class="tag">n8n</span><span class="tag">Apify</span><span class="tag">Data Extraction</span><span class="tag">Google Sheets</span></div>
       </div>
       <div class="card">
         <h3>AI Facebook Post Creator — Telegram Approval Workflow</h3>
         <p>Send a topic on Telegram — Gemini AI writes a Facebook post and sends it back for your approval. Approve to publish; ask for changes and it rewrites. Nothing goes live without your OK.</p>
+        <p><strong>Why it matters:</strong> small pages and businesses know they should post consistently, but writing every post from scratch is where the habit dies. This workflow cuts the effort to a one-line topic and a tap — while the approval loop keeps a human in control of the brand voice, so automation never publishes something you wouldn't say yourself.</p>
         <div class="tags"><span class="tag">n8n</span><span class="tag">Gemini AI</span><span class="tag">Facebook API</span><span class="tag">Human-in-the-Loop</span></div>
       </div>
       <div class="card">
         <h3>Workshop Registration Automation — Form, Sheets &amp; Email</h3>
         <p>A complete registration system: a web form saves participants to Google Sheets, checks duplicates automatically, and auto-emails the course schedule — date, building and room.</p>
+        <p><strong>Why it matters:</strong> event organisers usually juggle a form, a spreadsheet and a pile of manual confirmation emails — and duplicate registrations slip through. Here, registration, duplicate checking and participant communication run as one system: every participant gets the right schedule instantly, and the organiser watches it happen in one clean sheet.</p>
         <div class="tags"><span class="tag">n8n</span><span class="tag">Google Sheets</span><span class="tag">Gmail</span><span class="tag">Duplicate Check</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section>
+<section id="experience">
   <div class="wrap">
     <p class="kicker">Career Progression</p>
     <h2>Nearly 8 Years Across MIS, Data &amp; Business Development</h2>
+    <p class="lead">Each role widened the same craft: <strong>from keeping one company's numbers straight, to designing the systems that keep whole programmes honest.</strong> Manufacturing taught me operational data; the development sector taught me field data at scale, donor accountability and training people who are not data specialists to trust and use a system. Click any role to expand the details.</p>
 
     <details open>
       <summary><span class="role">Business Development Specialist</span> — Inorizon AI, Dhaka <span class="when">Aug 2026 – Present</span></summary>
+      <p class="story">At Inorizon — a technical partner and sister concern of GRM Consulting Services — I work where data expertise meets business growth: finding the opportunities, writing the winning proposals, and making sure the data-collection systems behind donor-funded programmes are designed properly from day one. It is the commercial side of everything I learned in MIS: a proposal only wins when the numbers, the methodology and the delivery plan all hold together.</p>
       <ul>
         <li><b>Business development:</b> identify and evaluate new opportunities across corporate and development-sector clients — tender tracking, partnership scouting and market research.</li>
         <li><b>Proposal writing &amp; bid management:</b> lead technical and financial proposals for donor-funded projects (UNDP, Start Network and similar agencies), coordinating consortium partners and submission compliance.</li>
@@ -163,6 +211,7 @@
 
     <details>
       <summary><span class="role">Deputy Manager, MIS</span> — BRAC, Dhaka <span class="when">Mar 2023 – Feb 2026</span></summary>
+      <p class="story">BRAC was the scale chapter. Field teams across multiple programmes generated data in different formats, on different cycles, for different donors — and leadership needed one consolidated, trustworthy view. I owned that consolidation: the indicators, the dashboards, the audits, and the training that made field staff see the MIS as their tool rather than head office's homework. The work directly shaped programme adjustments and supported new funding decisions.</p>
       <ul>
         <li><b>MIS leadership:</b> consolidated field-level data from multiple programmes into a central MIS for strategic planning and donor decisions.</li>
         <li><b>KPI &amp; performance tracking:</b> defined performance indicators and reporting frameworks with programme leads, highlighting progress and performance gaps.</li>
@@ -174,6 +223,7 @@
 
     <details>
       <summary><span class="role">Information Systems Analyst</span> — Star Pipes &amp; Plastics Ltd., Dhaka <span class="when">Jul 2019 – Feb 2023</span></summary>
+      <p class="story">In manufacturing, bad data shows up fast — in stock counts, dispatch delays and sales figures nobody believes. At Star Pipes I analysed how production, sales and logistics actually moved, then led the MIS and ERP module implementations that matched those real processes instead of fighting them. The reporting automation built here cut manual data-entry errors by roughly 40% — the result that convinced me automation, done carefully, is a quality tool and not just a speed tool.</p>
       <ul>
         <li><b>Sales &amp; operational MIS:</b> analysed business processes and led implementation of MIS and ERP modules for production, sales and logistics.</li>
         <li><b>Data validation:</b> managed system audits and established validation and reconciliation protocols for management reporting.</li>
@@ -183,6 +233,7 @@
 
     <details>
       <summary><span class="role">MIS Officer</span> — Bombay Sweets &amp; Co. Ltd., Dhaka <span class="when">Aug 2018 – Apr 2019</span></summary>
+      <p class="story">My foundation role, at one of Bangladesh's best-known food manufacturers. Running the core MIS across finance, sales and inventory taught me the unglamorous disciplines everything else stands on: consistency checks, completeness, standard formats, and training busy staff to follow a reporting procedure because it makes their own work easier.</p>
       <ul>
         <li><b>Enterprise MIS:</b> managed the core MIS across finance, sales and inventory, ensuring data consistency and completeness.</li>
         <li><b>Compliance &amp; training:</b> regular compliance checks on data processes; onboarded and trained staff on new data systems and standardised reporting procedures.</li>
@@ -191,25 +242,29 @@
   </div>
 </section>
 
-<section>
+<section id="skills">
   <div class="wrap">
     <p class="kicker">Capabilities &amp; Ecosystem</p>
     <h2>Technical Stack &amp; Skills</h2>
+    <p class="lead">Three toolkits, one workflow: <strong>automation</strong> to collect and move information, <strong>BI</strong> to analyse and present it, and <strong>domain delivery</strong> to make sure the system survives contact with real teams, real field conditions and real deadlines.</p>
     <div class="stack">
       <div class="card">
         <h3>AI &amp; Automation</h3>
+        <p>My current building toolkit. I design n8n workflows end to end — triggers, AI extraction and generation with Gemini, API integrations, error handling and human approval steps — and deploy them self-hosted or in the cloud. The goal is never automation for its own sake: it is a specific person's repetitive hour, given back.</p>
         <div class="chips">
           <span class="chip">n8n (Self-Hosted &amp; Cloud)</span><span class="chip">Google Gemini API</span><span class="chip">AI Agents</span><span class="chip">Apify Web Scraping</span><span class="chip">Telegram API</span><span class="chip">Google Sheets &amp; Calendar APIs</span><span class="chip">REST API &amp; Webhooks</span><span class="chip">Make.com</span><span class="chip">Zapier</span><span class="chip">ngrok</span>
         </div>
       </div>
       <div class="card">
         <h3>Data &amp; Business Intelligence</h3>
+        <p>The analytical core of my career. I build Power BI and Excel reporting that managers actually open — KPI definitions agreed with the people being measured, validation and reconciliation so the numbers can be trusted, and variance analysis that explains <em>why</em> a figure moved, not just that it did. Python supports the heavier analysis work when spreadsheets reach their limit.</p>
         <div class="chips">
           <span class="chip">Power BI Dashboards</span><span class="chip">Advanced MS Excel</span><span class="chip">Tableau</span><span class="chip">SQL (Basic)</span><span class="chip">Python — pandas, NumPy, Seaborn, scikit-learn</span><span class="chip">KPI Definition &amp; Monitoring</span><span class="chip">Data Validation &amp; Reconciliation</span><span class="chip">Variance Analysis</span>
         </div>
       </div>
       <div class="card">
         <h3>Domain &amp; Delivery</h3>
+        <p>Where systems meet organisations. Full MIS cycle ownership — from KoboToolbox form design and MEAL frameworks in the field, to BRD/SRS documentation, ERP module rollouts and SOPs. On the business side, I write the technical and financial proposals that fund this work, and train the end users who decide whether a system lives or dies.</p>
         <div class="chips">
           <span class="chip">MIS Cycle Ownership</span><span class="chip">KoboToolbox Form Design</span><span class="chip">MEAL Frameworks</span><span class="chip">Technical &amp; Financial Proposals</span><span class="chip">BRD / SRS Documentation</span><span class="chip">ERP Modules (Production, Sales, Inventory)</span><span class="chip">SOP Development</span><span class="chip">End-User Training</span>
         </div>
@@ -218,27 +273,28 @@
   </div>
 </section>
 
-<section>
+<section id="education">
   <div class="wrap">
     <p class="kicker">Academic &amp; Professional Credentials</p>
     <h2>Education, Certifications &amp; Languages</h2>
+    <p class="lead">A mathematician's training underneath a computer science master's — which is why I care as much about whether a number is <strong>right</strong> as about how fast it was produced. My certifications follow the same pattern: formal grounding in monitoring &amp; evaluation, then self-directed depth in data science and AI automation as the field moved.</p>
     <div class="edu">
       <div class="card">
         <h3>Academic Degrees</h3>
-        <div class="item"><div class="yr">2017 – 2018</div><div class="deg">M.Sc. in Computer Science &amp; Engineering</div><div class="org">Stamford University Bangladesh</div></div>
-        <div class="item"><div class="yr">2007 – 2012</div><div class="deg">B.Sc. in Mathematics</div><div class="org">Jahangirnagar University</div></div>
-        <div class="item"><div class="yr">2015 – 2016</div><div class="deg">Diploma in ICT</div><div class="org">Bangladesh Computer Council</div></div>
+        <div class="item"><div class="yr">2017 – 2018</div><div class="deg">M.Sc. in Computer Science &amp; Engineering</div><div class="org">Stamford University Bangladesh</div><div class="note">The systems and software foundation behind my ERP, database and automation work.</div></div>
+        <div class="item"><div class="yr">2007 – 2012</div><div class="deg">B.Sc. in Mathematics</div><div class="org">Jahangirnagar University</div><div class="note">Statistics and analytical reasoning — the reason my dashboards start with definitions, not charts.</div></div>
+        <div class="item"><div class="yr">2015 – 2016</div><div class="deg">Diploma in ICT</div><div class="org">Bangladesh Computer Council</div><div class="note">Practical computing and information systems training, completed alongside my early career.</div></div>
       </div>
       <div class="card">
         <h3>Certifications &amp; Training</h3>
-        <div class="item"><div class="yr">Nov 2024</div><div class="deg">Project Monitoring, Evaluation, Accountability &amp; Learning (MEAL)</div><div class="org">Bangladesh Institute of Management</div></div>
-        <div class="item"><div class="yr">2026</div><div class="deg">The Data Science Course: Complete Data Science Bootcamp</div><div class="org">Udemy — Statistics, Python Data Analysis, Regression, Clustering, Neural Networks (TensorFlow 2)</div></div>
-        <div class="item"><div class="yr">2026 • In Progress</div><div class="deg">AI Automation Engineering (n8n)</div><div class="org">Creative IT Institute &amp; Self-Directed</div></div>
+        <div class="item"><div class="yr">Nov 2024</div><div class="deg">Project Monitoring, Evaluation, Accountability &amp; Learning (MEAL)</div><div class="org">Bangladesh Institute of Management</div><div class="note">The formal framework behind my indicator design and donor reporting at BRAC and Inorizon.</div></div>
+        <div class="item"><div class="yr">2026</div><div class="deg">The Data Science Course: Complete Data Science Bootcamp</div><div class="org">Udemy — Statistics, Python Data Analysis, Regression, Clustering, Neural Networks (TensorFlow 2)</div><div class="note">Deepened the Python and machine-learning side of my analytics practice.</div></div>
+        <div class="item"><div class="yr">2026 • In Progress</div><div class="deg">AI Automation Engineering (n8n)</div><div class="org">Creative IT Institute &amp; Self-Directed</div><div class="note">Formal training behind the four working automation systems in my portfolio above.</div></div>
       </div>
       <div class="card">
         <h3>Languages</h3>
-        <div class="item"><div class="deg">Bengali</div><div class="org">Native Proficiency</div></div>
-        <div class="item"><div class="deg">English</div><div class="org">Professional Working Proficiency</div></div>
+        <div class="item"><div class="deg">Bengali</div><div class="org">Native Proficiency</div><div class="note">Field work, training and stakeholder communication across Bangladesh.</div></div>
+        <div class="item"><div class="deg">English</div><div class="org">Professional Working Proficiency</div><div class="note">Donor reporting, proposals and documentation for international clients and agencies.</div></div>
       </div>
     </div>
   </div>
@@ -249,7 +305,8 @@
     <p class="kicker">Let's Collaborate</p>
     <h2>Ready to Discuss an Automation Project, MIS Role or Consultancy?</h2>
     <div class="contact">
-      <p style="color:var(--muted)">Whether you need an AI automation built in n8n, dashboards and reporting systems that run themselves, or an experienced MIS specialist for your programme — feel free to reach out directly.</p>
+      <p>Whether you need an AI automation built in n8n, dashboards and reporting systems that run themselves, or an experienced MIS specialist for your programme — feel free to reach out directly.</p>
+      <p>For freelance clients, my builds include an <strong>AI appointment assistant</strong> (Telegram to Google Calendar), a <strong>lead generation machine</strong> (scraping to a clean outreach sheet), an <strong>AI Facebook post creator</strong> with an approval loop, and <strong>workshop registration systems</strong> — plus a fixed-price <strong>automation audit</strong> if you want your existing processes reviewed first. Every build is delivered working, demoed, and documented — no black boxes.</p>
       <div class="row">
         <div><div class="k">Primary Email</div><div class="v">rfrahad@gmail.com</div></div>
         <div><div class="k">Mobile / WhatsApp</div><div class="v">+880 1750-243543</div></div>
