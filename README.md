@@ -76,4 +76,4 @@ Today I work in two directions:
 - 💻 **GitHub:** [github.com/rifatfrahad](https://github.com/rifatfrahad)
 - 🌐 **Portfolio:** [rifatfrahad.github.io](https://rifatfrahad.github.io/)
 
-*Available for freelance automation projects, consulting and MIS roles.*
+*Available for MIS roles, consulting & freelance automation projects.*
