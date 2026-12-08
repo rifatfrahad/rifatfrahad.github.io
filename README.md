@@ -74,6 +74,7 @@ Today I work in two directions:
 - ✉️ **Email:** rfrahad@gmail.com
 - 📱 **Mobile / WhatsApp:** +880 1750-243543
 - 💻 **GitHub:** [github.com/rifatfrahad](https://github.com/rifatfrahad)
+- 🔗 **LinkedIn:** [linkedin.com/in/rifat-faisal-rahad-9b95b3286](https://www.linkedin.com/in/rifat-faisal-rahad-9b95b3286/)
 - 🌐 **Portfolio:** [rifatfrahad.github.io](https://rifatfrahad.github.io/)
 
 *Available for MIS roles, consulting & freelance automation projects.*
